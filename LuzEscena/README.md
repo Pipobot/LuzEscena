@@ -27,7 +27,6 @@ LuzEscena/
 │   ├── MER.md                      MER normalizado y justificación del diseño
 │   ├── MER_LuzEscena.png           Diagrama del MER
 │   ├── mer.dot                     Fuente editable del diagrama
-│   └── GUIA_GITHUB.md              Pasos para subir el proyecto a GitHub
 └── src/
     ├── main/java/cl/luzescena/
     │   ├── Launcher.java           Punto de entrada para IntelliJ
