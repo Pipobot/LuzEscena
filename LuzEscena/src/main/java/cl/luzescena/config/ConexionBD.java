@@ -33,8 +33,7 @@ public class ConexionBD {
         try {
             return DriverManager.getConnection(url, usuario, clave);
         } catch (SQLException e) {
-            throw new PersistenciaException("No se pudo conectar con la base de datos. Verifique que MySQL esté en ejecución, "
-                    + "que exista la base 'luzescena' y que los datos de db.properties sean correctos.", e);
+            throw new PersistenciaException("No se pudo conectar con la base de datos. Verifique que MySQL esté en ejecución que exista la base 'luzescena' y que los datos de db.properties sean correctos.", e);
         }
     }
 
