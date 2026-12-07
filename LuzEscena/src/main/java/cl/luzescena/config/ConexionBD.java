@@ -28,6 +28,19 @@ public class ConexionBD {
         this.configurada = true;
     }
 
+    /**
+     * Returns an open database connection. The caller must close it.
+     *
+     * @return an open database connection
+     * @throws SQLException if a connection cannot be established
+     */
+    public static Connection getConnection() throws SQLException {
+        try {
+            return new ConexionBD().abrir();
+        } catch (PersistenciaException e) {
+            throw new SQLException(e.getMessage(), e);
+        }
+    }
 
     public Connection abrir() throws PersistenciaException {
         cargarConfiguracion();
