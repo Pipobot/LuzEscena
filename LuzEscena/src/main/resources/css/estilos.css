@@ -1,0 +1,199 @@
+/* ==========================================================================
+   LuzEscena · hoja de estilos única para todas las vistas (RF7)
+   Paleta: azul noche (escenario), ámbar (luz) y neutros claros.
+   ========================================================================== */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-size: 14px;
+    -fx-background-color: #f5f3ee;
+    -fx-text-fill: #1f2933;
+}
+
+/* ---------------------------------------------------------------- encabezado */
+
+.encabezado {
+    -fx-background-color: linear-gradient(to right, #1b2440, #2c3a63);
+}
+
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #f2a900;
+}
+
+.subtitulo {
+    -fx-font-size: 13px;
+    -fx-text-fill: #dfe5f5;
+}
+
+.barra-herramientas {
+    -fx-background-color: #ebe7dc;
+    -fx-border-color: transparent transparent #d6d1c4 transparent;
+}
+
+.pie {
+    -fx-background-color: #ebe7dc;
+    -fx-border-color: #d6d1c4 transparent transparent transparent;
+}
+
+.resumen {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b2440;
+}
+
+.mensaje {
+    -fx-text-fill: #52606d;
+    -fx-font-size: 12px;
+}
+
+/* ---------------------------------------------------------------- formularios */
+
+.titulo-formulario {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1b2440;
+}
+
+.tarjeta {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d6d1c4;
+    -fx-border-radius: 8;
+    -fx-padding: 14;
+}
+
+.titulo-tarjeta {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c98a00;
+}
+
+.text-field, .combo-box {
+    -fx-background-radius: 5;
+    -fx-border-radius: 5;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #f2a900;
+    -fx-border-width: 2;
+}
+
+/* ---------------------------------------------------------------- botones */
+
+.button {
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+    -fx-font-weight: bold;
+}
+
+.boton-primario {
+    -fx-background-color: #f2a900;
+    -fx-text-fill: #1b2440;
+}
+
+.boton-primario:hover {
+    -fx-background-color: #ffc233;
+}
+
+.boton-secundario {
+    -fx-background-color: #2c3a63;
+    -fx-text-fill: white;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #3d4f85;
+}
+
+.boton-peligro {
+    -fx-background-color: #b3261e;
+    -fx-text-fill: white;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #d13c33;
+}
+
+/* ---------------------------------------------------------------- tabla */
+
+.table-view {
+    -fx-background-radius: 6;
+    -fx-border-color: #d6d1c4;
+    -fx-border-radius: 6;
+}
+
+.table-view .column-header-background,
+.table-view .filler {
+    -fx-background-color: #1b2440;
+}
+
+.table-view .column-header {
+    -fx-background-color: #1b2440;
+    -fx-border-color: transparent;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell {
+    -fx-cell-size: 36px;
+}
+
+/* I2: un estilo distinto para cada estado */
+.table-row-cell.fila-pendiente {
+    -fx-background-color: #fff4cc;
+}
+
+.table-row-cell.fila-en-proceso {
+    -fx-background-color: #d9e8ff;
+}
+
+.table-row-cell.fila-finalizada {
+    -fx-background-color: #d8efd9;
+    -fx-opacity: 0.85;
+}
+
+.table-row-cell.fila-finalizada .table-cell {
+    -fx-text-fill: #4b5b4c;
+    -fx-font-style: italic;
+}
+
+.table-row-cell.fila-pendiente .table-cell {
+    -fx-text-fill: #6b4e00;
+}
+
+.table-row-cell.fila-en-proceso .table-cell {
+    -fx-text-fill: #12408a;
+}
+
+.table-row-cell .table-cell {
+    -fx-alignment: CENTER_LEFT;
+}
+
+/* La fila seleccionada se distingue de los tres estados */
+.table-row-cell:filled:selected {
+    -fx-background-color: #1b2440;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: white;
+    -fx-font-style: normal;
+}
+
+/* ---------------------------------------------------------------- cuadros de diálogo */
+
+.dialog-pane {
+    -fx-background-color: #f5f3ee;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #1f2933;
+}
+
+.dialog-pane > .button-bar > .container > .button {
+    -fx-background-color: #2c3a63;
+    -fx-text-fill: white;
+}

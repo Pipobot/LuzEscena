@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.luzescena.controller.FormularioReservaController"
+      spacing="14.0" prefWidth="780.0">
+    <padding>
+        <Insets top="20.0" right="24.0" bottom="20.0" left="24.0"/>
+    </padding>
+
+    <Label fx:id="lblTitulo" text="Nueva solicitud" styleClass="titulo-formulario"/>
+
+    <HBox spacing="16.0">
+        <!-- Datos generales de la solicitud -->
+        <VBox spacing="10.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Datos de la solicitud" styleClass="titulo-tarjeta"/>
+            <GridPane hgap="10.0" vgap="10.0">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="90.0"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <Label text="Código" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtCodigo" promptText="LUZ-0001"
+                           GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Label text="Tipo" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbTipo" promptText="Seleccione el tipo" maxWidth="Infinity"
+                          GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                <Label text="Descripción" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtDescripcion" promptText="Descripción del servicio"
+                           GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                <Label text="Jornadas" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtJornadas" promptText="Entre 1 y 100"
+                           GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                <Label text="Estado" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbEstado" maxWidth="Infinity"
+                          GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+
+        <!-- Organizador existente o nuevo -->
+        <VBox spacing="10.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Organizador" styleClass="titulo-tarjeta"/>
+            <RadioButton fx:id="rbExistente" text="Usar un organizador existente"/>
+            <ComboBox fx:id="cmbOrganizador" promptText="Seleccione un organizador" maxWidth="Infinity"/>
+            <RadioButton fx:id="rbNuevo" text="Registrar un organizador nuevo"/>
+            <GridPane fx:id="panelOrganizadorNuevo" hgap="10.0" vgap="8.0">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="60.0"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <Label text="Código" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtOrgCodigo" promptText="ENT-0001"
+                           GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Label text="Nombre" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtOrgNombre" promptText="Nombre ficticio"
+                           GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                <Label text="Correo" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtOrgCorreo" promptText="contacto@empresa.example.com"
+                           GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="16.0">
+        <!-- Campos propios de FocoLED (se habilitan solo si el tipo es FocoLED) -->
+        <VBox fx:id="panelFoco" spacing="10.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Datos de FocoLED" styleClass="titulo-tarjeta"/>
+            <GridPane hgap="10.0" vgap="10.0">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="110.0"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <Label text="Potencia (W)" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtPotencia" promptText="Entre 1 y 500"
+                           GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Label text="Montaje" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbMontaje" promptText="Seleccione" maxWidth="Infinity"
+                          GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+
+        <!-- Campos propios de Proyector (se habilitan solo si el tipo es Proyector) -->
+        <VBox fx:id="panelProyector" spacing="10.0" styleClass="tarjeta" HBox.hgrow="ALWAYS">
+            <Label text="Datos de Proyector" styleClass="titulo-tarjeta"/>
+            <GridPane hgap="10.0" vgap="10.0">
+                <columnConstraints>
+                    <ColumnConstraints minWidth="110.0"/>
+                    <ColumnConstraints hgrow="ALWAYS"/>
+                </columnConstraints>
+                <Label text="Resolución" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbResolucion" promptText="Seleccione" maxWidth="Infinity"
+                          GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                <Label text="Soporte" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbSoporte" promptText="Seleccione" maxWidth="Infinity"
+                          GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="10.0" alignment="CENTER_RIGHT">
+        <Button fx:id="btnCancelar" text="Cancelar" onAction="#onCancelar"
+                cancelButton="true" styleClass="boton-secundario"/>
+        <Button fx:id="btnGuardar" text="Guardar" onAction="#onGuardar"
+                defaultButton="true" styleClass="boton-primario"/>
+    </HBox>
+</VBox>

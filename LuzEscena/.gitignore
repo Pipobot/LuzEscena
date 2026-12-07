@@ -1,0 +1,21 @@
+# Compilados y dependencias descargadas
+target/
+out/
+*.class
+*.jar
+*.war
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Credenciales locales (NUNCA subir). Se versiona solo db.properties.example
+src/main/resources/db.properties
+
+# Sistema operativo y logs
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*

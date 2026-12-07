@@ -1,0 +1,9 @@
+# Configuración de la base de datos de LuzEscena (MySQL).
+#
+# 1) Copie este archivo como "db.properties" en la misma carpeta (src/main/resources).
+# 2) Escriba su usuario y su clave de MySQL local.
+# El archivo db.properties está en .gitignore: NO se sube a GitHub.
+
+db.url=jdbc:mysql://localhost:3306/luzescena?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=America/Santiago&connectTimeout=5000
+db.usuario=root
+db.clave=CAMBIE_ESTA_CLAVE
