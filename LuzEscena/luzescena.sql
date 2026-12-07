@@ -42,7 +42,7 @@ CREATE TABLE reserva_iluminacion (
     cantidad_jornadas   INT          NOT NULL,
     estado              VARCHAR(12)  NOT NULL DEFAULT 'PENDIENTE',
     tipo                VARCHAR(10)  NOT NULL,
-    codigo_organizador  VARCHAR(8)   NOT NOT NULL,
+    codigo_organizador  VARCHAR(8)   NOT NULL,
     CONSTRAINT pk_reserva PRIMARY KEY (codigo),
     CONSTRAINT fk_reserva_organizador FOREIGN KEY (codigo_organizador) REFERENCES organizador (codigo),
     CONSTRAINT ck_reserva_codigo CHECK (codigo REGEXP '^LUZ-[0-9]{4}$'),
