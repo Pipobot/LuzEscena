@@ -28,10 +28,6 @@ import javafx.stage.Stage;
 
 import java.util.List;
 
-/**
- * Controlador del formulario secundario, usado para registrar (RF1) y editar (RF4) solicitudes.
- * Se abre en una ventana modal y recibe el Repository y la solicitud a editar desde PrincipalController.
- */
 public class FormularioReservaController {
 
     @FXML private Label lblTitulo;

@@ -29,10 +29,7 @@ import javafx.stage.Stage;
 
 import java.io.IOException;
 
-/**
- * Controlador de la vista principal: lista, busca, edita, elimina y avanza de estado las solicitudes.
- * Solo se comunica con el Repository; nunca con el DAO ni con SQL.
- */
+
 public class PrincipalController {
 
     @FXML private TextField txtBuscar;

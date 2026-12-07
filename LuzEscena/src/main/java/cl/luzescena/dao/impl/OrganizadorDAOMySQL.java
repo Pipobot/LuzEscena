@@ -14,7 +14,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-/** Implementación MySQL de OrganizadorDAO. Todo el SQL usa PreparedStatement con parámetros. */
 public class OrganizadorDAOMySQL implements OrganizadorDAO {
 
     private static final String SELECT = "SELECT codigo, nombre, correo FROM organizador";

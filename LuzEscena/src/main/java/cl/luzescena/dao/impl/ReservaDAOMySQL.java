@@ -22,12 +22,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Implementación MySQL de ReservaDAO.
- *
- * Los subtipos se guardan en tablas separadas (foco_led, proyector) ligadas a reserva_iluminacion
- * por la misma clave. Las operaciones que tocan más de una tabla se ejecutan en una transacción.
- */
+
 public class ReservaDAOMySQL implements ReservaDAO {
 
     private static final String SELECT = """
