@@ -22,7 +22,7 @@ solicitudes de tipo **FocoLED** y **Proyector**, calcula su valor en pesos chile
 ```
 LuzEscena/
 ├── pom.xml                         Dependencias y plugins de Maven
-├── sql/luzescena.sql               Script de creación de la base de datos y datos de prueba
+├── luzescena.sql               Script de creación de la base de datos y datos de prueba
 ├── docs/
 │   ├── MER.md                      MER normalizado y justificación del diseño
 │   ├── MER_LuzEscena.png           Diagrama del MER
